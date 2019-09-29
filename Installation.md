@@ -6,7 +6,7 @@
 	      }
         }
 
-## 2. Add the library to your Gradle(app) dependancies
+## 2. Add the library to your Gradle(app) dependencies
     dependencies {  
         ...  
         implementation 'com.github.G-Corporation:RetrofitHelper:1.1.5'
