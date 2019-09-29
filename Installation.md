@@ -1,5 +1,3 @@
-# Installation
-
 ## 1. Add Jitpack to your Gradle(Project)
     allprojects {
      repositories {
