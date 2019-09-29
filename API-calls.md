@@ -1,5 +1,3 @@
-# API calls
-
 ## POST  
 Sample `POST` request:  
 ```kotlin
