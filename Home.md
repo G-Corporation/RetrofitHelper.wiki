@@ -2,7 +2,7 @@
   
 
 ### 1. [Installation](Installation)
-### 1. [Configuration](Configuration)
-### 1. [API calls](API calls)
+### 2. [Configuration](Configuration)
+### 3. [API calls](API-calls)
 
 
