@@ -1,5 +1,3 @@
-# Configuration
-
 Create a static reroficClient object to use in your code.  
 A simple example is:  
 ```kotlin
