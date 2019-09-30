@@ -1,6 +1,6 @@
 # Retrofit Helper Documentation  
 
 ### [Home](Home)  
-### Adding to project
-### Configuration
-### Api calls
+### 1. [Installation](Installation)
+### 2. [Configuration](Configuration)
+### 3. [API calls](API-calls)
